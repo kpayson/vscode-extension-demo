@@ -4,10 +4,12 @@
       "command": "node",
       "args": ["/Users/kenpayson/Documents/repos2/vscode-extension-demo/mcp-server.js"],
       "description": "VS Code MCP Demo Server with simple tools",
+      "status": "RUNNING - Terminal ID: 8cd62921-25ef-4825-be10-18e92e7c510f",
       "tools": [
         {
           "name": "hello-world",
-          "description": "Greeting tool with optional name parameter"
+          "description": "Greeting tool with optional name parameter",
+          "example": "hello-world with {name: 'John'} -> 'Hello, John! This is a response from the MCP demo server.'"
         },
         {
           "name": "get-time", 

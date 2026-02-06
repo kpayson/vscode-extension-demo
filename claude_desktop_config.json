@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vscode-mcp-demo": {
+      "command": "node",
+      "args": ["/Users/kenpayson/Documents/repos2/vscode-extension-demo/mcp-server.js"],
+      "env": {
+        "DEMO_MCP_SERVER": "true"
+      }
+    }
+  }
+}
