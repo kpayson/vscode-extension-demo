@@ -1,0 +1,56 @@
+{
+  "name": "vscode-mcp-demo",
+  "displayName": "VS Code MCP Demo Extension",
+  "description": "Demo extension that exposes MCP endpoints for AI/Copilot integration",
+  "version": "0.0.1",
+  "publisher": "demo-publisher",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vscode-mcp-demo.startMcpServer",
+        "title": "Start MCP Demo Server",
+        "category": "MCP Demo"
+      },
+      {
+        "command": "vscode-mcp-demo.stopMcpServer",
+        "title": "Stop MCP Demo Server", 
+        "category": "MCP Demo"
+      },
+      {
+        "command": "vscode-mcp-demo.testHelloWorld",
+        "title": "Test Hello World Tool",
+        "category": "MCP Demo"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "download-api": "echo 'Skipping proposed API download'",
+    "postdownload-api": "echo 'Proposed API not needed'",
+    "postinstall": "npm run download-api",
+    "mcp-server": "node mcp-server.js",
+    "test-mcp": "node test-mcp-server.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.101.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.4.1",
+    "@typescript-eslint/parser": "^6.4.1",
+    "@vscode/dts": "^0.4.1",
+    "@vscode/test-cli": "^0.0.4",
+    "@vscode/test-electron": "^2.3.4",
+    "eslint": "^8.47.0",
+    "typescript": "^5.9.2"
+  }
+}

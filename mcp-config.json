@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "demo-mcp-server": {
+      "command": "node",
+      "args": ["/Users/kenpayson/Documents/repos2/vscode-extension-demo/mcp-server.js"],
+      "description": "VS Code MCP Demo Server with simple tools",
+      "tools": [
+        {
+          "name": "hello-world",
+          "description": "Greeting tool with optional name parameter"
+        },
+        {
+          "name": "get-time", 
+          "description": "Returns current timestamp"
+        },
+        {
+          "name": "echo-message",
+          "description": "Echoes provided message"
+        },
+        {
+          "name": "get-extension-info",
+          "description": "Returns server information"
+        }
+      ],
+      "transport": "stdio",
+      "env": {
+        "DEMO_MCP_SERVER": "true"
+      }
+    }
+  }
+}
